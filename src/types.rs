@@ -19,6 +19,7 @@ impl SendType {
             SendType::Razer,
             SendType::DD,
             SendType::MouClassInputInjection,
+            SendType::SendInput,
         ]
     }
 }
